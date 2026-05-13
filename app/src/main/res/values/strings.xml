@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Laptop Blog</string>
+    <string name="app_screen_title">Блог про вибір ноутбука</string>
+    <string name="app_screen_description">Тема ЛБ2: покупка ноутбука. Додавайте, редагуйте та видаляйте пости.</string>
+    <string name="post_title_hint">Назва поста</string>
+    <string name="post_content_hint">Текст поста</string>
+    <string name="add_post_button">Додати пост</string>
+    <string name="save_changes_button">Зберегти зміни</string>
+    <string name="clear_form_button">Очистити</string>
+    <string name="posts_list_title">Список постів</string>
+    <string name="edit_button">Редагувати</string>
+    <string name="delete_button">Видалити</string>
+    <string name="empty_posts">Поки що постів немає. Додайте перший запис.</string>
+    <string name="empty_fields_error">Заповніть назву та текст поста</string>
+    <string name="post_added">Пост додано</string>
+    <string name="post_updated">Пост оновлено</string>
+    <string name="post_deleted">Пост видалено</string>
+</resources>
